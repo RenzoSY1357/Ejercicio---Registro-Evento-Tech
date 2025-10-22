@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <main>
+        <form>
+            <div class="Encabezado">
+                <h1 class="titulo">Formulario Evento Tecnologico</h1>
+            </div>
+            <!-- Informacion personal -->
+            <fieldset>
+                <legend class="h1">Informacion Personal</legend>
+                <div>
+                    <label for="nombre">Nombre Completo:</label>
+                    <input type="text" id="nombre" name="nombre" required>
+                </div>
+                <div>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div>
+                    <label for="telefono">Telefono:</label>
+                    <input type="tel" id="telefono" name="telefono" minlength="9" maxlength="9" required>
+                </div>
+            </fieldset>
+
+            <!-- Informacion del evento -->
+            <fieldset>
+                <legend>Detalles de la Inscripción</legend>
+                <div>
+                    <label for="nacimiento">Fecha de nacimiento:</label>
+                    <input type="date" id="nacimiento" name="nacimiento" required>
+                </div>
+                <div>
+                    <label for="acompañantes">Numero de acompañantes:</label>
+                    <input type="number" min="0" max="5" id="acompañantes" name="acompañantes" required>
+                </div>
+            </fieldset>
+
+            <!-- Credenciales -->
+            <fieldset>
+                <legend >Cuenta de Usuario</legend>
+                <div>
+                    <label for="password">Contraseña:</label>
+                    <input type="password" id="password" name="password" minlength="5" maxlength="25" required>
+                </div>
+                <div>
+                    <label for="rpassword">Repite contraseña:</label>
+                    <input type="password" id="rpassword" name="rpassword" minlength="5" maxlength="25" required>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Buscar sesiones o ponentes</legend>
+                <div>
+                    <label for="busqueda"></label>
+                    <input type="search" id="busqueda" name="busqueda">
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Actividad profesional </legend>
+                
+                <div>
+                    <!-- Identificador oculto -->
+                    <input type="hidden" name="idEvento" value="...">
+                </div>
+
+                <div class="rango">
+                    <label for="range">Experiencia:</label>
+                    <p>¿Como calificarias tu nivel experiencia del 1 al 10?</p>
+                    <input type="range" id="range" min="1" max="10" value="5" required>
+                    <span id="RangoValor"></span>
+                </div>
+
+                    <!-- Acreditaciones -->
+                <div>
+                    <label for="color">Color acreditacion:</label>
+                    <input type="color" id="color" name="color" required>
+                </div>
+                
+                    <!-- Perfil linkedin -->
+                <div>
+                    <label for="perfil">Perfil linkedin:</label>
+                    <input type="url" id="perfil" name="perfil">
+                </div>
+
+                <div>
+                    <label for="comprobante">Comprobante estudiante:</label>
+                    <input type="file" id="comprobante" name="comprobante" accept="image/*,application/pdf">
+                </div>
+            </fieldset>
+
+            
+            <fieldset>
+                <!-- tipo de entrada -->
+                <legend>Tipo de entrada</legend>
+                <div class="entradas">
+                    <!-- <div class="entrada"> -->
+                    <label class="entrada" for="general">
+                        <input type="radio" id="general" name="entrada" value="general" checked required>
+                        General
+                    </label>
+                    <!-- </div> -->
+                    <!-- <div class="entrada"> -->
+                    <label class="entrada" for="estudiante">
+                        <input type="radio" id="estudiante" name="entrada" value="estudiante" required>
+                       Estudiante
+                    </label>
+                    <!-- </div> -->
+                    
+                    <!-- <div class="entrada"> -->
+                    <label class="entrada" for="vip">
+                        <input type="radio" id="vip" name="entrada" required>
+                        VIP
+                    </label>
+                    <!-- </div> -->
+                </div>
+            </fieldset>
+
+            <!-- Talleres? -->
+            <fieldset>
+                <legend>Talleres</legend>
+                <label for="taller">Selecciona los talleres:</label>
+                <select id="taller" name="taller" size="4" multiple required>
+                    <option value="web">Desarrollo Web</option>
+                    <option value="ia">Inteligencia Artificial</option>
+                    <option value="cloud">Computación en la Nube</option>
+                    <option value="iot">Internet de las Cosas</option>
+                    <option value="seguridad">Ciberseguridad</option>
+                    <option value="blockchain">Blockchain</option>
+                    <option value="mobile">Desarrollo Móvil</option>
+                    <option value="data">Big Data y Analítica</option>
+                </select>
+            </fieldset>
+            
+            <!-- Pais de origen -->
+            <fieldset>
+                <legend>Otros campos</legend>
+                <label for="pais">Selecciona tu país:</label>
+                <select name="pais" id="pais" required>
+                    <option value="">--Selecciona un país--</option>
+                    <option value="argentina">Argentina</option>
+                    <option value="bolivia">Bolivia</option>
+                    <option value="brasil">Brasil</option>
+                    <option value="chile">Chile</option>
+                    <option value="colombia">Colombia</option>
+                    <option value="ecuador">Ecuador</option>
+                    <option value="mexico">México</option>
+                    <option value="paraguay">Paraguay</option>
+                    <option value="peru">Perú</option>
+                    <option value="uruguay">Uruguay</option>
+                    <option value="venezuela">Venezuela</option>
+                    <option value="otro">Otro</option>
+                </select>
+            </fieldset>
+
+            <!-- Preguntas y comentarios -->
+            <fieldset>
+                <!-- Biografia breve -->
+                <div>
+                    <label for="biografia">Biografia breve:</label>
+                    <textarea name="biografia" id="biografia" placeholder="Breve biografia" required></textarea>
+                </div>
+                
+                <div>
+                    <label for="comentario">Preguntas y comentarios:</label>
+                    <textarea name="comentario" id="comentario" maxlength="200"></textarea>
+                </div>
+
+            </fieldset>
+
+            <fieldset>
+                <div>
+                    <input type="checkbox" id="terminos" name="terminos" required="required">
+                    <label class="condiciones" for="terminos">Acepto los terminos y condiciones</label>
+                </div>
+            </fieldset>
+            
+            <!-- Botones -->
+            <div class="botones">
+                <button type="submit" id="submit">Enviar</button>
+                <button type="reset" id="reset">Limpiar</button>
+                <button type="button" id="button">Ayuda</button>
+            </div>
+        </form>
+
+    </main>
+
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js"></script>
+</body>
+</html>

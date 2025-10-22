@@ -1,0 +1,264 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: rgb(82, 82, 82);
+    margin: 0;
+    padding: 0;
+    color: rgb(102, 101, 101);
+}
+
+main {
+    padding: 1rem;
+}
+
+.Encabezado {
+    text-align: center;
+    margin: 1rem 0;
+    width: 100%;
+    margin-left: 0;
+    margin-right: 0;
+    margin-bottom: 40px;
+    padding-bottom:0.5px;
+    padding-top:0.5px;
+    background-color: #ffb151;
+    color: #fff;
+}
+
+form {
+    max-width: 400px;
+    margin: 0 auto;
+    background: white;
+    box-shadow: 0 2px 8px rgb(157, 157, 157);
+    border-radius: 8px;
+    padding-top: 1.2rem;
+    padding-bottom: 1.2rem;
+}
+
+fieldset {
+    border: none;
+    margin-bottom: 1.5rem;
+    border-bottom: 1.5px solid rgb(195, 192, 192);
+}
+
+legend {
+    font-size: 1.3rem;
+    font-weight: bold;
+    width: 100%;
+    margin-bottom: 0.7rem;
+    text-align: left;
+    color: #ff9800;
+    letter-spacing: 0.5px;
+    border-bottom: 2px solid #ffb151;
+    padding: 0.3rem;
+    background: #ffde3853;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(255, 184, 81, 0.07);
+}
+
+label {
+    margin-bottom: 0.5rem;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 4px;
+}
+/* 
+fieldset div {
+    display: flex;
+    align-items: center;
+} */
+
+.condiciones {
+    margin-left: 5px;
+    align-items: center;
+    height: 100%;
+}
+
+input[type="checkbox"]{
+    width: 1.2em;
+    height: 1.2em;
+    margin:0px;
+    vertical-align: middle;
+}
+
+.entradas {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+    margin-top: 1rem;
+}
+
+.entrada {
+    display: flex;
+    cursor: pointer;
+    align-items: center;
+    font-weight: bold;
+    gap: 1rem;
+    padding: 0.5rem 1rem;
+}
+
+.entrada label {
+    margin: 0;
+    padding: 0;
+    line-height: 1;
+    font-size: 1.2rem;
+    display: block;
+}
+
+.entrada input[type="radio"]{
+    vertical-align: middle;
+    margin: 0;
+    padding: 0;
+    width: 1.2em;
+    height: 1.2em;
+}
+/*
+.entrada label {
+    font-weight: bold;
+    min-width: 120px;
+} */
+/* 
+textarea {
+    resize: none;
+    overflow: auto;
+} */
+
+
+input, select, textarea, button {
+    width: 100%;
+    padding: 0.5rem;
+    margin-bottom: 1rem;
+    font-size: 1rem;
+    border-radius: 4px;
+    border: 1px solid rgb(162, 160, 160);
+    box-sizing: border-box;
+}
+
+#nacimiento {
+    cursor: text;
+}
+
+input[type="color"] {
+    width: 100%;
+    height: 40px;
+    padding: 0;
+    margin-bottom: 1rem;
+    border: 2px solid #ccc;
+    border-radius: 6px;
+    background: #f5f5f5;
+    box-shadow: none;
+    cursor: pointer;
+    vertical-align: middle;
+    transition: border-color 0.2s;
+}
+input[type="color"]:focus, input[type="color"]:hover {
+    border-color: #ff9800;
+    outline: none;
+}
+
+textarea#biografia, textarea#comentario {
+    box-sizing: border-box;
+    resize: none;
+    min-height: 8rem;
+    overflow: auto;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: 1px solid rgb(253, 222, 46);
+    border-color: rgb(255, 215, 15);
+    background-color: hsl(53, 100%, 70%);
+}
+
+input:hover, select:hover, textarea:hover {
+    border-color: rgb(255, 215, 15);
+}
+
+/* No estoy usando esto por el momento, por si acaso esta ahi */
+input:disabled, select:disabled, textarea:disabled {
+    background: rgb(249, 249, 249);
+    color: #b0b0b0;
+    border-style: dashed;
+}
+
+input.error, select.error, textarea.error {
+    border: 2px solid red;
+    background: white;
+}
+
+input[required], select[required], textarea[required]{
+    border-left: 4px solid #ff9800;
+    background: #fffde7;
+}
+
+button {
+    width: auto;
+    cursor: pointer;
+    margin: 0.5rem;
+    background: #ff9800;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 0.6rem 1.4rem;
+    font-weight: bold;
+    box-shadow: 0 2px 6px rgba(255, 184, 81, 0.08);
+    transition: background 0.2s, box-shadow 0.2s;
+}
+button:hover, button:focus {
+    background: #ffb151;
+    box-shadow: 0 4px 12px rgba(255, 184, 81, 0.15);
+    outline: none;
+}
+
+.rango {
+    position: relative;
+    padding-bottom: 2.2rem;
+}
+
+.rango p {
+    text-align: center;
+}
+.rango input[type="range"] {
+    display: block;
+    width: 100%;
+    cursor: pointer;
+}
+#RangoValor {
+    position: absolute;
+    left: 0;
+    background: #616161;
+    color: #fff;
+    padding: 0.2rem 0.5rem;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    white-space: nowrap;
+}
+
+
+
+
+@media (min-width: 760px){
+    form {
+        max-width: 700px;
+        gap: 2rem;
+    }
+
+    .titulo {
+        grid-column: 1 / span 2;
+    }
+
+    fieldset {
+        padding-bottom: 2rem;
+        margin-top: 2rem;
+        margin-left: 4rem;
+        margin-right: 4rem;
+    }
+    button {
+        font-size: 1.1rem;
+    }
+
+    div.botones {
+        display: flex;
+        justify-content: center;
+        gap: 1rem;
+    }
+}
+
+
